@@ -1,0 +1,10 @@
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Romain Axup', '2001-03-21', '866-728-7898', 'raxup0@cnbc.com', '301 Butternut Court', '2025-07-25');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Iona Beelby', '2007-10-01', '733-235-0568', 'ibeelby1@hostgator.com', '9 Alpine Park', '2024-09-10');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Norton Hinder', '2005-05-18', '935-959-5743', 'nhinder2@naver.com', '44935 Riverside Court', '2024-12-19');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Aurelie Roma', '2009-03-14', '287-632-1828', 'aroma3@livejournal.com', '52 Mesta Avenue', '2025-08-15');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Carri Hawkridge', '2002-04-24', '718-439-2214', 'chawkridge4@eepurl.com', '18 American Center', '2024-06-30');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Lucretia Wileman', '2003-08-02', '534-529-3876', 'lwileman5@hc360.com', '28669 Morningstar Park', '2024-12-30');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Howey Bramhall', '2010-03-27', '849-988-6793', 'hbramhall6@google.ca', '21 Fremont Trail', '2024-05-14');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Ronda Clayill', '2014-11-15', '637-966-7653', 'rclayill7@eventbrite.com', '9 Mosinee Pass', '2025-05-29');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Dorolisa Heinzler', '2011-10-01', '983-547-2417', 'dheinzler8@wikimedia.org', '9 Eagle Crest Parkway', '2024-02-02');
+insert into wisatawan (nama, tanggal_lahir, no_telepon, email, alamat, tanggal_daftar) values ('Ida Odgaard', '2004-11-25', '422-855-8728', 'iodgaard9@hao123.com', '40 Muir Circle', '2024-03-14');

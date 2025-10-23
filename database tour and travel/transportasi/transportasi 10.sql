@@ -1,0 +1,10 @@
+insert into transportasi (nama, harga, kapasitas) values ('travel executive1', 1000000, 9);
+insert into transportasi (nama, harga, kapasitas) values ('minibus1', 800000, 13);
+insert into transportasi (nama, harga, kapasitas) values ('minibus2', 800000, 20);
+insert into transportasi (nama, harga, kapasitas) values ('minibus1', 800000, 16);
+insert into transportasi (nama, harga, kapasitas) values ('travel executive2', 1000000, 12);
+insert into transportasi (nama, harga, kapasitas) values ('travel executive2', 1000000, 8);
+insert into transportasi (nama, harga, kapasitas) values ('bus2', 4500000, 37);
+insert into transportasi (nama, harga, kapasitas) values ('mobil1', 200000, 5);
+insert into transportasi (nama, harga, kapasitas) values ('bus1', 4500000, 21);
+insert into transportasi (nama, harga, kapasitas) values ('travel executive2', 1000000, 12);

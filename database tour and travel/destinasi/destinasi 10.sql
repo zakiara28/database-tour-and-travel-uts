@@ -1,0 +1,10 @@
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Kakadu National Park', '8:00', 'Excepteur sint occaecat cupidatat non proident', '7 Artisan Plaza');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Forbidden City', '20:40', 'Ut enim ad minim veniam', '6 Dixon Pass');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Patagonia', '3:21', 'Excepteur sint occaecat cupidatat non proident', '36 Crest Line Court');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Yosemite National Park', '15:44', 'Ut enim ad minim veniam', '282 Killdeer Point');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Tikal', '22:51', 'sunt in culpa qui officia deserunt mollit anim id est laborum.', '698 Elgar Alley');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Uluru', '7:06', 'quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.', '865 Macpherson Point');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Serengeti National Park', '2:52', 'Excepteur sint occaecat cupidatat non proident', '02 Cambridge Drive');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Atacama Desert', '13:47', 'consectetur adipiscing elit.', '6709 High Crossing Place');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Zion National Park', '22:21', 'Ut enim ad minim veniam', '3209 4th Street');
+insert into destinasi (nama_destinasi, jam_operasional, deskripsi, lokasi) values ('Socotra', '15:19', 'Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.', '07 Lerdahl Place');

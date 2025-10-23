@@ -1,0 +1,10 @@
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Nedi Ayton', '612-918-2395', 'Employee');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Mela Daine', '981-512-6375', 'Manager');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Lonnie Baldazzi', '175-695-1366', 'Manager');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Phip Heminsley', '874-375-3601', 'Manager');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Marion McKinnon', '434-133-2298', 'Manager');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Cris Weeke', '570-714-1872', 'Employee');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Ellswerth Bigham', '253-447-9179', 'Manager');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Darsey Randle', '781-696-6633', 'Employee');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Reg Asbury', '721-753-1881', 'Manager');
+insert into karyawan (nama_karyawan, no_telepon, role) values ('Nehemiah O''Towey', '711-779-5375', 'Manager');

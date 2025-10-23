@@ -1,0 +1,10 @@
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Golden Glow Lodge', '0 Mayfield Alley', 'Executive Room', 2);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Sunset Inn', '9 Clyde Gallagher Center', 'Garden View Room', 3);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Meadowbrook Manor', '6886 Nancy Junction', 'Penthouse Suite', 6);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Riverfront Retreat', '20 Truax Terrace', 'Family Room', 6);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Harborview Hotel', '92816 Gerald Terrace', 'Executive Room', 2);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Bluebird Inn', '684 Stuart Crossing', 'Family Room', 4);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Harborview Hotel', '0575 Stang Hill', 'Deluxe Room', 3);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Willow Creek Retreat', '38433 Darwin Trail', 'Deluxe Room', 3);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Starlight Suites', '92 Village Center', 'Standard Room', 2);
+insert into hotel (nama_hotel, lokasi, jenis_kamar, kapasitas) values ('Palm Tree Paradise Hotel', '42151 Monument Street', 'Standard Room', 3);

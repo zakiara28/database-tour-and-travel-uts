@@ -1,0 +1,10 @@
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (1, 1426988, 'Yogyakarta', 'Semarang', 3);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (2, 4600215, 'Yogyakarta', 'Palembang', 1);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (3, 5616436, 'Bandung', 'Yogyakarta', 3);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (4, 2714055, 'Medan', 'Medan', 4);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (5, 1540177, 'Palembang', 'Surabaya', 5);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (6, 5487453, 'Malang', 'Surabaya', 5);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (7, 5603856, 'Bandung', 'Bekasi', 2);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (8, 3232026, 'Surabaya', 'Semarang', 1);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (9, 5775875, 'Bekasi', 'Bandung', 3);
+insert into paket (nama, harga_paket, kota_keberangkatan, kota_tujuan, jangka_waktu) values (10, 2903841, 'Bekasi', 'Bandung', 1);

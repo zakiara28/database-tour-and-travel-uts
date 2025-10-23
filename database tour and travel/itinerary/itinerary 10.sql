@@ -1,0 +1,10 @@
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (1, 1, '4:21 PM', '9:06 PM', 'makan');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (2, 3, '1:13 AM', '5:01 AM', 'wisata');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (3, 4, '8:57 AM', '6:58 PM', 'makan');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (4, 2, '5:29 PM', '4:16 AM', 'wisata');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (5, 4, '11:33 PM', '2:39 AM', 'wisata');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (6, 5, '2:24 AM', '11:13 PM', 'wisata');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (7, 1, '2:51 AM', '6:32 AM', 'wisata');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (8, 2, '4:54 PM', '4:21 AM', 'wisata');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (9, 4, '1:18 PM', '10:23 PM', 'istirahat');
+insert into itinerary (id_paket, hari_ke, jam_mulai, jam_selesai, jenis_aktivitas) values (10, 4, '3:53 PM', '9:14 PM', 'makan');

@@ -1,0 +1,10 @@
+insert into restoran (nama_restoran, lokasi) values ('Mountain Top Eatery', '41 Talisman Hill');
+insert into restoran (nama_restoran, lokasi) values ('The Hungry Bear', '166 Farmco Park');
+insert into restoran (nama_restoran, lokasi) values ('Golden Spoon Bistro', '73996 Bluejay Parkway');
+insert into restoran (nama_restoran, lokasi) values ('Tasty Bites Diner', '76932 Fordem Lane');
+insert into restoran (nama_restoran, lokasi) values ('Whispering Pines Tavern', '6 Cardinal Lane');
+insert into restoran (nama_restoran, lokasi) values ('Golden Spoon Bistro', '77648 Eastlawn Parkway');
+insert into restoran (nama_restoran, lokasi) values ('Tasty Bites Diner', '1 Sullivan Parkway');
+insert into restoran (nama_restoran, lokasi) values ('Tasty Bites Diner', '6 South Point');
+insert into restoran (nama_restoran, lokasi) values ('Golden Spoon Bistro', '50 Kim Plaza');
+insert into restoran (nama_restoran, lokasi) values ('Harbor Lights Grill', '42974 Northview Terrace');
